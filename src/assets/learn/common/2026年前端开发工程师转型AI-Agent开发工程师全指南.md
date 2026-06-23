@@ -1,3 +1,18 @@
+---
+id: frontend-to-ai-agent-2026
+title: 2026年前端开发工程师转型AI Agent开发工程师全指南
+category: AI Agent
+level: 进阶
+source: 技术站
+date: 2026-04-22
+readTime: 18 min
+description: 系统分析前端工程师转向 AI Agent 开发的必要性、技术差距、学习路线和求职准备。
+tags:
+  - AI Agent
+  - 前端转型
+  - 学习路线
+---
+
 # 2026年前端开发工程师转型AI Agent开发工程师全指南
 
 > 作者：深海鱼  

@@ -535,7 +535,8 @@ export const bookmarkSections = [
     tools: [
       { name: 'AgentGuide', url: 'https://adongwanai.github.io/AgentGuide/', category: '学习资料', note: 'Agent 模式学习资料汇总。' },
       { name: 'AI Agents From Zero', url: 'https://github.com/didilili/ai-agents-from-zero', category: 'GitHub', note: '从零学习 AI Agent 的 GitHub 项目，适合作为 Agent 入门资料。' },
-      { name: 'Ai-Learn', url: 'https://github.com/tangyudi/Ai-Learn', category: 'GitHub', note: 'AI 学习资料仓库，适合系统整理 AI 基础、工具和实践内容。' }
+      { name: 'Ai-Learn', url: 'https://github.com/tangyudi/Ai-Learn', category: 'GitHub', note: 'AI 学习资料仓库，适合系统整理 AI 基础、工具和实践内容。' },
+      { name: 'LLM Course', url: 'https://github.com/mlabonne/llm-course', category: 'GitHub', note: '系统学习大语言模型、微调、量化、RAG 和 Agent 的开源课程。' }
     ]
   }
 ]

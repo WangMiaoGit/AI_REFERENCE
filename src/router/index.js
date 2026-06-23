@@ -12,6 +12,24 @@ const routes = [
     meta: { title: '首页' },
   },
   {
+    path: '/knowledge',
+    name: 'Knowledge',
+    component: () => import('../pages/KnowledgePage/index.vue'),
+    meta: { title: '知识库' },
+  },
+  {
+    path: '/knowledge/article-list',
+    name: 'KnowledgeArticleList',
+    component: () => import('../pages/KnowledgeArticleListPage/index.vue'),
+    meta: { title: '知识库文档' },
+  },
+  {
+    path: '/knowledge/:id',
+    name: 'KnowledgeDetail',
+    component: () => import('../pages/KnowledgeDetailPage/index.vue'),
+    meta: { title: '知识详情' },
+  },
+  {
     path: '/test',
     name: 'PersonalTest',
     component: () => import('../pages/PersonalTest/index.vue'),

@@ -8,6 +8,7 @@ const route = useRoute()
 // 导航菜单项
 const menuItems = [
   { name: '首页', path: '/index', icon: '🏠' },
+  { name: '知识库', path: '/knowledge', icon: '📚' },
   { name: '个人测试', path: '/test', icon: '⚗' },
   { name: '收藏', path: '/favorites', icon: '⭐' },
   { name: '关于', path: '/about', icon: 'ℹ️' },
